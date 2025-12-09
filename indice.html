@@ -1,0 +1,181 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal - Nuevo Diseño</title>
+    <style>
+        
+        /* 1. Definición de la Animación (Keyframes) */
+        @keyframes rebote {
+            0% { transform: translateY(0); } 
+            50% { transform: translateY(-20px); } 
+            100% { transform: translateY(0); }
+        }
+
+        /* 2. Aplicación de la Animación a la Imagen */
+        #imagen-animada {
+            width: 250px; /* Reducido un poco para el diseño */
+            height: auto;
+            margin-bottom: 20px; /* Espacio debajo de la imagen */
+            
+            /* Aplicamos la animación */
+            animation-name: rebote;         
+            animation-duration: 2s;         
+            animation-timing-function: ease-in-out; 
+            animation-iteration-count: infinite; 
+        }
+
+        /* --- ESTILOS GENERALES Y DE FONDO --- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #eee; 
+            background-image: none; 
+        }
+
+        /* Contenedor principal que mantiene el ancho y centra */
+        .main-content-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: LAVENDERBLUSH; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); 
+            min-height: 100vh;
+        }
+
+        /* --- ENCABEZADO SUPERIOR (AZUL OSCURO) --- */
+        .header-bg {
+            background-color: #FFF0F5; /* Thistle */
+            color: Gold;
+            text-align: center;
+            border-bottom: 3px solid #002D5A; /* Borde inferior más oscuro */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+        
+        .header-bg p {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: YellowGreen;
+            margin: 0;
+        }
+        
+        /* --- DISEÑO DE COLUMNAS (NEGRO) --- */
+        .layout-grid {
+            display: flex;
+            height: calc(100vh - 75px); 
+            overflow: hidden; 
+        }
+
+        /* Columna de Índice (Izquierda - LAVENDERBLUSH) */
+        .sidebar-index {
+            width: 200px; 
+            padding: 15px;
+            background-color: FFF0F5; 
+            border-right: 1px solid #33AA33;
+            flex-shrink: 0; 
+            color: #000000; 
+        }
+
+        /* Título del índice */
+        .sidebar-index h2 {
+            color: #94CD32; 
+            font-size: 1.5em;
+            margin-top: 0;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #33AA33;
+        }
+
+        /* Lista de enlaces del índice */
+        .sidebar-index ol {
+            padding-left: 0;
+            list-style: none; 
+            margin: 0;
+        }
+
+        .sidebar-index li {
+            margin-bottom: 8px;
+            font-size: 1em;
+        }
+
+        /* Estilo de los enlaces en el índice */
+        .sidebar-index a {
+            text-decoration: none;
+            color: #94CD32; 
+            font-size: 0.9em;
+        }
+        
+        .sidebar-index a:hover {
+             text-decoration: underline;
+             color: #000080;
+        }
+ /* Columna de Contenido (Derecha - cetis ) */
+        .content-area {
+            flex-grow: 1; 
+            padding: 20px;
+            body background=Cetis.png;
+            
+            /* Ajuste para que el contenido se centre y se apile bien */
+            display: flex;
+            flex-direction: column; /* Apila la imagen y el texto verticalmente */
+            justify-content: center; /* Centrar verticalmente */
+            align-items: center; /* Centrar horizontalmente */
+            text-align: center;
+        }
+
+        .content-area p {
+            color: #000000; 
+            font-size: 1.5em; /* Reducido para dejar espacio a la imagen */
+            font-weight: bold;
+            max-width: 80%; /* Asegura que el texto no se extienda demasiado */
+           ]  
+   </style>
+</head>
+<body>
+    <div class="fondo.jpeg">
+        
+        <div class="header-bg">
+		<marquee>
+            <p>CENTRO DE ESTUDIOS TECNOLOGICOS Industrial y de Servicios No.54 "Guadalupe Victoria"</p>
+			</marquee>
+            <p></p>
+        </div>
+        <div class="layout-grid">
+            <div class="sidebar-index">
+			<a name="arriba"><br></a>
+            <a href="#abajo">ir abajo</a>
+                <h2>Índice</h2>
+			<a href="introduccion.html" target="miMarco">Introduccion</a>
+		 <p><a href="https://butronsaid23071026-sketch.github.io/Clasificacion-de-Drogas/" target="miMarco">Las drogas y su clasificacion</a>
+		 <p><a href="https://arguetajorge23080321-web.github.io/ej.-mi-pagina-web_c/" target="miMarco">Fentanilo</a>
+		 <p><a href="https://tadeo78383.github.io/meta9/" target="miMarco">Metanfetamina</a>
+		 <p><a href="https://morquechocarolina23070324-stack.github.io/WEB/" target="miMarco">Vapeadores</a>
+		 <p><a href="https://bautistaari.github.io/mico/" target="miMarco">Cannabis (MARIHUANA)</a>
+		 <p><a href="https://dla1234hyt.github.io/project-tabaco/index.html/" target="miMarco">Tabaco</a>
+		 <p><a href="https://dominguezivan23080130-ship-it.github.io/WEB/" target="miMarco">Alcohol</a>
+		 <p><a href="https://posadasnathalia23080404-dot.github.io/mi-pagina-web/" target="miMarco">Benzodiacepinas</a>
+         <p><a href="https://catalanangel23080307-web.github.io/BETA2/" target="miMarco">Inhalables</a>
+		 <p><a href="https://nm4mrrqg2b-gif.github.io/equipo115bP/" target="miMarco">Estimulante de tipo anfetanimico y nuevas sustancias</a>
+		 <p><a href="glosario.html" target="miMarco">Glosario, Patrones de conducta y transtornos asociados</a>
+		 <p><a href="conclusion.html" target="miMarco">Conclusion</a>
+		 <p><a href="formula.html" target="miMarco">Formulario</a>
+		 <p><a href="referencias.html" target="miMarco">Referencias Bibliograficas</a>
+		 <p><a href="galeri.html" target="miMarco">Galeria de Imagenes</a>
+		 <p><a href="creditos.html" target="miMarco">Creditos</a>
+		 <hr>		
+         <a name="abajo"><br></a>
+         <a href="#arriba">ir arriba</a>       
+            </div>
+         <div class="content-area">
+		  <iframe name="miMarco" width="800" height="900">
+		 <frame name=contenido src=contenido.html>
+		 </iframe>
+	</div>
+    </div>
+    </div>
+	
+</body>
+</body>
